@@ -22,7 +22,7 @@ import java.util.ArrayList;
 public class WorkoutSummaryActivity extends AppCompatActivity {
 
     private static final int SMS_PERMISSION_REQUEST = 101;
-    private static final String HARDCODED_PHONE = "+923214859895";
+    private static final String HARDCODED_PHONE = "";
 
     private String workoutName;
     private ArrayList<String> selectedSlots;
