@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FitnessApp</string>
+    <string name="watch_tutorial">WATCH TUTORIAL</string>
+    <string name="book_slot">BOOK SLOT</string>
+</resources>

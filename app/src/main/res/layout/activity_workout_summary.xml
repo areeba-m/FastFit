@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/gray_light"
+    android:id="@+id/main">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/red_primary"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Workout Summary"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Summary Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card_bg"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <!-- Workout -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Workout"
+                    android:textSize="14sp"
+                    android:textColor="@color/gray_text"
+                    android:layout_marginBottom="5dp"/>
+
+                <TextView
+                    android:id="@+id/tvSummaryWorkout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Leg Press"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_marginBottom="12dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/gray_border"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Selected Slots -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Selected Slots"
+                    android:textSize="14sp"
+                    android:textColor="@color/gray_text"
+                    android:layout_marginBottom="5dp"/>
+                <TextView
+                    android:id="@+id/tvSummarySlots"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Morning"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_marginBottom="12dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/gray_border"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Nutrition Total -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nutrition Total"
+                    android:textSize="14sp"
+                    android:textColor="@color/gray_text"
+                    android:layout_marginBottom="5dp"/>
+
+                <TextView
+                    android:id="@+id/tvSummaryNutrition"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$0.00"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/red_primary"
+                    android:layout_marginBottom="12dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/gray_border"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Total Price -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total Price"
+                    android:textSize="14sp"
+                    android:textColor="@color/gray_text"
+                    android:layout_marginBottom="5dp"/>
+                <TextView
+                    android:id="@+id/tvSummaryTotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$0.00"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/red_primary" />
+            </LinearLayout>
+
+            <!-- Send Plan Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSendPlan"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="SEND PLAN"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/red_button_bg"
+                android:layout_marginBottom="12dp"
+                app:icon="@drawable/share"
+                app:iconPadding="8dp"
+                app:iconGravity="textStart"
+                app:iconTint="@color/white"
+                app:backgroundTint="@null"/>
+
+
+            <!-- Send SMS Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSendSMS"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="SEND SMS"
+                android:textColor="@color/gray_text"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/gray_button_bg"
+                android:layout_marginBottom="12dp"
+                app:icon="@drawable/sms"
+                app:iconPadding="8dp"
+                app:iconGravity="textStart"
+                app:iconTint="@color/gray_text"
+                app:backgroundTint="@null"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Share your workout plan via WhatsApp, Email, or SMS"
+                android:textSize="14sp"
+                android:textColor="@color/gray_text"
+                android:gravity="center"
+                android:layout_gravity="center" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

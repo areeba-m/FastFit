@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red_primary">#BD2828</color>
+    <color name="red_dark">#990000</color>
+    <color name="red_light">#D92020</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_btn">#BCBCBC</color>
+    <color name="gray_btn_disabled">#9B9B9B</color>
+    <color name="gray_text">#757575</color>
+    <color name="gray_text_disabled">#4E4E4E</color>
+    <color name="gray_border">#E0E0E0</color>
+    <color name="slot_unselected">#FFFFFF</color>
+    <color name="slot_selected">#CC0000</color>
+</resources>
